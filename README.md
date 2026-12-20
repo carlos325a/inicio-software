@@ -4,5 +4,5 @@ En este repositorio se irá documentando el progreso de aprendizaje tanto dentro
 
 ## Objetivos actuales (20/12/2026)
 - [x] Crear y clonar mi primer repositorio
-- [ ] Subir mi primer cambio (commit y push)
-- [ ] Organizar mis primeras carpetas de práctica
+- [x] Subir mi primer cambio (commit y push)
+- [x] Organizar mis primeras carpetas de práctica
